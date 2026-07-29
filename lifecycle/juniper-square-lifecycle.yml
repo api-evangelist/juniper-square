@@ -1,0 +1,10 @@
+generated: '2026-07-19'
+method: searched
+source: https://status.junipersquare.com/
+# No public versioning or deprecation policy is published; the developer API is a
+# sales-led, per-customer engagement. A public status page is operated.
+versioning: null
+deprecation: null
+sla: null
+status_page: https://status.junipersquare.com/
+deprecated_operations: []

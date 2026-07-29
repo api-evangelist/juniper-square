@@ -1,0 +1,58 @@
+generated: '2026-07-19'
+method: searched
+status: published
+source: https://www.junipersquare.com/gpx/headless
+name: Headless GPX
+summary: >-
+  Juniper Square's official Model Context Protocol (MCP) surface for its GPX fund
+  operating system for private markets. Any MCP-compatible client (Claude,
+  Microsoft Copilot, ChatGPT, Gemini, or a custom IDE) can connect to a customer's
+  Juniper Square data. It inherits authentication, permissions, row-level and
+  document-level controls, and audit from the customer's existing Juniper Square
+  configuration; agents operate within the same trust boundary as human users.
+server:
+  transport: http
+  hosting: hosted
+  provisioning: per-customer
+  url: null   # provisioned per customer; no public/global MCP endpoint is published
+docs:
+- https://www.junipersquare.com/gpx/headless
+- https://www.junipersquare.com/platform/apis-and-integrations
+- https://www.junipersquare.com/news/headless-gpx
+clients:
+- Claude
+- Microsoft Copilot
+- ChatGPT
+- Gemini
+- any MCP-compatible client
+# Launch surface is read-access; roadmap adds write capabilities, agent-driven
+# actions, and a headless LP Portal. Capabilities below are the documented data
+# domains, not verbatim tool names (Juniper Square does not publish a tool list).
+capabilities:
+- name: contacts
+  access: read
+- name: accounts
+  access: read
+- name: offerings
+  access: read
+- name: prospects
+  access: read
+- name: investment_entities
+  access: read
+- name: positions
+  access: read
+- name: subscriptions
+  access: read
+- name: documents
+  access: read
+- name: activities
+  access: read
+- name: communications
+  access: read
+- name: transactions
+  access: read
+example_workflows:
+- Build formatted investor tear sheets before LP meetings
+- Retrieve recent positions and communications for an investor
+- Drill into GL expenses and transaction details
+- Flag stale AML/KYC documentation

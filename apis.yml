@@ -1,8 +1,17 @@
 aid: juniper-square
 name: Juniper Square
-description: 'Juniper Square is a company surfaced as a portfolio company of fifth-wall, redpoint-ventures,
-  ribbit-capital and added to the API Evangelist network as a stub for enrichment. Sector: fintech. This
-  profile is a lead awaiting the enrichment pipeline.'
+description: >-
+  Juniper Square is the fund operating system (GPX) for private markets, used by
+  2,300+ private-markets GPs to raise capital, run fund administration and fund
+  accounting, manage investor relationships through an investor portal, and handle
+  compliance and reporting. It combines connected technology, unified data, fund
+  administration expertise, and AI. For developers it exposes a sales-led developer
+  API with broad read/write coverage across investor data, fund accounting,
+  payments, compliance, and reporting, plus Headless GPX — an official Model
+  Context Protocol (MCP) surface that connects Claude, Microsoft Copilot, ChatGPT,
+  Gemini, or any MCP-compatible client to a customer's Juniper Square data under
+  its existing permissions and audit. Sector: fintech / proptech, private markets
+  and commercial real estate investment management.
 url: https://raw.githubusercontent.com/api-evangelist/juniper-square/refs/heads/main/apis.yml
 x-type: company
 x-source: vc-portfolio
@@ -12,12 +21,32 @@ x-backed-by:
 - ribbit-capital
 x-tier: stub
 x-tier-reason: portfolio-lead
+accessModel:
+  pricing: unknown
+  onboarding: unknown
+  trial: false
+  try_now: false
+  public: false
+  label: Unknown
+  confidence: low
+  source: []
+  generated: '2026-07-22'
+  method: derived
 specificationVersion: '0.20'
 created: '2026-07-17'
-modified: '2026-07-17'
+modified: '2026-07-19'
+image: https://assets.junipersquare.com/images/_1200x630_crop_center-center_82_none/share.png?v=1779402326
 tags:
 - Company
 - Fintech
+- Private Markets
+- Real Estate
+- Investment Management
+- Fund Administration
+- Fund Accounting
+- Investor Portal
+- MCP
+- AI
 apis: []
 maintainers:
 - FN: Kin Lane
@@ -27,3 +56,38 @@ maintainers:
 common:
 - type: Website
   url: https://www.junipersquare.com/
+- type: Documentation
+  url: https://www.junipersquare.com/platform/apis-and-integrations
+- type: MCPServer
+  url: mcp/juniper-square-mcp.yml
+- type: Blog
+  url: https://www.junipersquare.com/resources
+- type: Support
+  url: https://support.junipersquare.com
+- type: Login
+  url: https://login.junipersquare.com
+- type: TermsOfService
+  url: https://www.junipersquare.com/terms-of-use
+- type: PrivacyPolicy
+  url: https://www.junipersquare.com/privacy-policy
+- type: GitHubOrganization
+  url: https://github.com/junipersquare
+- type: StatusPage
+  url: https://status.junipersquare.com/
+- type: Lifecycle
+  url: lifecycle/juniper-square-lifecycle.yml
+- type: Conformance
+  url: conformance/juniper-square-conformance.yml
+- type: Compliance
+  url: https://trust.junipersquare.com/
+- type: TrustCenter
+  url: security/juniper-square-trust-center.yml
+- type: DomainSecurity
+  url: security/juniper-square-domain-security.yml
+- type: LLMsTxt
+  url: llms/juniper-square-llms.txt
+x-enrichment:
+  date: '2026-07-19'
+  status: backfilled
+  pass: local-v1
+  note: backfilled from .gitignore signal + verified work evidence
